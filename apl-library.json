@@ -1,20 +1,20 @@
 {
-  "name": "whatthepatch",
-  "package": "whatthepatch",
-  "version": "1.0.0",
-  "title": "مكتبة whatthepatch — مكتبة whatthepatch للغة APL للغة APL",
-  "description": "مكتبة whatthepatch للغة APL. كلمات عربية للغة APL تلف حزمة whatthepatch.",
-  "entry": "whatthepatch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "whatthepatch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "whatthepatch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-whatthepatch"
+ "name": "whatthepatch",
+ "package": "whatthepatch",
+ "version": "1.0.0",
+ "title": "مكتبة whatthepatch للغة APL",
+ "description": "مكتبة whatthepatch للغة APL. كلمات عربية للغة APL تلف حزمة whatthepatch.",
+ "entry": "whatthepatch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "whatthepatch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "whatthepatch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-whatthepatch"
 }
