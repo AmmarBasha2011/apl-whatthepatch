@@ -3,7 +3,7 @@
  "package": "whatthepatch",
  "version": "1.0.0",
  "title": "مكتبة whatthepatch للغة APL",
- "description": "مكتبة whatthepatch للغة APL. كلمات عربية للغة APL تلف حزمة whatthepatch.",
+ "description": "تحليل ملفات الفروق وتطبيقها بأسماء عربية: المقاطع والتطبيق.",
  "entry": "whatthepatch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
